@@ -1,0 +1,1 @@
+namespace ClientesApi.DTOs; public record ClienteDto(int Id, string Nombre, string Telefono, string Pais);
